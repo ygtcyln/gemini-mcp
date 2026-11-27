@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gemini-mcp": {
+      "command": "python",
+      "args": ["C:/path/to/gemini-mcp/server.py"],
+      "env": {
+        "GEMINI_API_KEY": "your-key-from-aistudio.google.com"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# secrets
+.env
+*.key
+# runtime data (per user)
+data/
+veri/
+models.json
+outputs/
+ciktilar/
+# backups of older server versions
+server_v*_yedek.py
+*.bak
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/

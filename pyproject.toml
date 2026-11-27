@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-mcp"
+version = "6.0.0"
+description = "MCP server exposing the Google Gemini API (text, image, video, speech, music, transcription, agents) to any MCP client."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.11"
+authors = [{ name = "ygtcyln" }]
+keywords = ["mcp", "gemini", "google-ai-studio", "claude", "model-context-protocol", "nano-banana", "lyria"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Multimedia",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "google-genai>=3.6",
+  "mcp>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+gemini-mcp = "gemini_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/ygtcyln/gemini-mcp"
+Issues = "https://github.com/ygtcyln/gemini-mcp/issues"
+
+[tool.setuptools]
+py-modules = ["gemini_mcp"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

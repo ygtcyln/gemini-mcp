@@ -131,6 +131,10 @@ ruff check . && pytest -q      # fully offline: the Gemini client is faked
 
 Contributions are welcome. Please keep tool responses compact and add a test for each new tool.
 
+## Support and contributions
+
+This project is shared as-is, free to use under Apache-2.0. Bug reports with clear steps to reproduce are welcome in Issues. Feature requests, custom work and private support are not offered. Pull requests are limited to collaborators. Never post your API key in an issue.
+
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). This is an independent project, not affiliated with Google. "Gemini" is a trademark of Google LLC.

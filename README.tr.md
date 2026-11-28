@@ -127,6 +127,10 @@ pip install -e ".[dev]"
 ruff check . && pytest -q      # tamamen çevrimdışı çalışır
 ```
 
+## Destek ve katkı
+
+Bu proje olduğu gibi, Apache-2.0 lisansıyla ücretsiz olarak paylaşılmaktadır. Nasıl tekrarlanacağı açıkça yazılmış hata bildirimlerini Issues bölümünde memnuniyetle karşılıyoruz. Özellik isteği, özel geliştirme ve birebir destek sunulmamaktadır. Pull request'ler yalnızca proje ekibine açıktır. API anahtarınızı asla bir issue'da paylaşmayın.
+
 ## Lisans
 
 Apache-2.0 (bkz. [LICENSE](LICENSE), [NOTICE](NOTICE)). Bağımsız bir projedir, Google ile bağlantısı yoktur.

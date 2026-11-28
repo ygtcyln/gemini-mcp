@@ -9,6 +9,34 @@ You:    "Make a 9:16 product video of this bicycle, then extend it by 5 seconds"
 Claude: generate_video(...) → videos/bicycle.mp4 → generate_video(previous_interaction_id=..., ...) → done
 ```
 
+## New to this? Start here
+
+**What is it, in plain words?** Claude is great at writing and thinking, but it cannot draw pictures, make videos or speak out loud by itself. Google's Gemini can. This project is a small "bridge" program that lets Claude use Gemini's skills. Once it is installed, you just ask Claude in normal language, for example *"make a square picture of a cozy coffee shop"*, and the finished file appears in a folder on your computer.
+
+**What can I ask for?**
+- Pictures and picture edits ("make the background white", "put this logo on a mug")
+- Short videos with sound, and making them longer
+- Turning text into speech, with many voices and languages
+- Background music or full songs
+- Writing out what is said in a recording
+- Long web research reports
+
+**What do I need?**
+1. A computer with **Python** installed. On Windows, get it from [python.org](https://www.python.org/downloads/) and tick **"Add Python to PATH"** during setup.
+2. The **Claude Desktop** app.
+3. A free **Gemini API key** from [Google AI Studio](https://aistudio.google.com/apikey). It is a long password-like code. Keep it secret.
+
+**Setup in 5 steps (about 10 minutes)**
+1. On this page, click the green **Code** button, then **Download ZIP**, and unzip it, for example to `Documents\gemini-mcp`.
+2. Open that folder, type `cmd` in the address bar, press Enter, then run `pip install -r requirements.txt`.
+3. In Claude Desktop open **Settings → Developer → Edit Config** and paste the block from [Install](#install) below. Put in the real path to `server.py` and your key.
+4. Fully quit Claude Desktop (also from the system tray) and open it again.
+5. Ask Claude: *"Use gemini-mcp to list your capabilities."* If you get an answer, you are done.
+
+**Does it cost money?** Making pictures, videos, music, speech and research reports is charged by Google to your key's billing account. Text questions are cheap. Claude asks before expensive jobs, and you can ask *"show my usage report"* at any time. Google AI Studio shows your real bill.
+
+**Something wrong?** The most common causes are a wrong path in the config, a missing key, or Claude not being fully restarted. Ask Claude *"what error did gemini-mcp return?"*. Errors are written in plain sentences.
+
 ## Why this server
 
 - **Complete:** 25 tools covering the whole current Gemini lineup (Gemini 4, Nano Banana 2.1, Omni 1.2 Flash, TTS 3.8, Lyria 3.5, Transcribe 3.5, Decision 1, Deep Research, Antigravity).

@@ -9,6 +9,34 @@ Siz:    "Bu bisikletin 9:16 tanıtım videosunu yap, sonra 5 saniye uzat"
 Claude: generate_video(...) → videos/bisiklet.mp4 → generate_video(previous_interaction_id=...) → tamam
 ```
 
+## Yeni misiniz? Buradan başlayın
+
+**Basitçe nedir?** Claude yazmakta ve düşünmekte çok iyidir, ama tek başına resim çizemez, video yapamaz, sesli konuşamaz. Google'ın Gemini'si bunları yapabilir. Bu proje, Claude'un Gemini'nin yeteneklerini kullanmasını sağlayan küçük bir "köprü" programıdır. Kurduktan sonra Claude'a normal cümlelerle istersiniz, örneğin *"sıcak bir kafenin kare bir resmini yap"*. Hazır dosya bilgisayarınızdaki bir klasöre kaydedilir.
+
+**Neler isteyebilirim?**
+- Resim üretme ve düzenleme ("arka planı beyaz yap", "bu logoyu kupaya koy")
+- Sesli kısa videolar ve onları uzatma
+- Yazıyı seslendirme (birçok ses ve dil)
+- Fon müziği ya da tam şarkı
+- Ses kaydındaki konuşmaları yazıya dökme
+- Uzun internet araştırması raporları
+
+**Neye ihtiyacım var?**
+1. **Python** kurulu bir bilgisayar. Windows'ta [python.org](https://www.python.org/downloads/) adresinden indirin. Kurulumda **"Add Python to PATH"** kutusunu işaretleyin.
+2. **Claude Desktop** uygulaması.
+3. [Google AI Studio](https://aistudio.google.com/apikey)'dan ücretsiz alınan bir **Gemini API anahtarı**. Uzun, şifreye benzeyen bir koddur; kimseyle paylaşmayın.
+
+**5 adımda kurulum (yaklaşık 10 dakika)**
+1. Bu sayfada yeşil **Code** düğmesine, sonra **Download ZIP**'e tıklayın. ZIP'i örneğin `Belgeler\gemini-mcp` klasörüne çıkarın.
+2. O klasörü açın, adres çubuğuna `cmd` yazıp Enter'a basın. Açılan pencerede `pip install -r requirements.txt` komutunu çalıştırın.
+3. Claude Desktop'ta **Ayarlar → Geliştirici → Yapılandırmayı Düzenle** bölümünü açın. Aşağıdaki [Kurulum](#kurulum) bölümündeki kodu yapıştırın; `server.py` dosyasının gerçek yolunu ve anahtarınızı yazın.
+4. Claude Desktop'ı tamamen kapatın (saat yanındaki simgeden de çıkın) ve yeniden açın.
+5. Claude'a şunu yazın: *"gemini-mcp ile yeteneklerini listele."* Cevap geliyorsa kurulum tamam.
+
+**Ücretli mi?** Resim, video, müzik, seslendirme ve araştırma raporu üretmek, anahtarınızın bağlı olduğu Google hesabından ücretlendirilir. Yazılı sorular ucuzdur. Claude pahalı işlerden önce size sorar. İstediğiniz zaman *"kullanım raporumu göster"* diyebilirsiniz. Kesin fatura Google AI Studio'da görünür.
+
+**Bir sorun mu var?** En sık sebepler şunlardır: yapılandırmadaki dosya yolu yanlıştır, anahtar eksiktir ya da Claude tamamen kapatılıp açılmamıştır. Claude'a *"gemini-mcp ne hata verdi?"* diye sorun; hatalar düz cümlelerle yazılır.
+
 ## Neden bu sunucu?
 
 - **Eksiksiz:** 25 araç, güncel Gemini serisinin tamamını kapsıyor: Gemini 4, Nano Banana 2.1, Omni 1.2 Flash, TTS 3.8, Lyria 3.5, Transcribe 3.5, Decision 1, Deep Research ve Antigravity.

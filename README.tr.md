@@ -1,4 +1,4 @@
-# gemini-mcp
+# google-ai-studio-mcp
 
 **Gemini API'nin bütün yetenekleri Claude ve diğer MCP istemcilerinde araç olarak:** metin, görsel (Nano Banana), sesli video (Gemini Omni), seslendirme ve özel sesler, müzik (Lyria), yazıya dökme, vektörler, karar modeli, Deep Research ve Antigravity ajanı.
 

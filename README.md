@@ -1,4 +1,4 @@
-# gemini-mcp
+# google-ai-studio-mcp
 
 **Every Gemini API capability as tools for Claude and any other MCP client:** text, images (Nano Banana), video with native audio (Gemini Omni), speech and custom voices, music (Lyria), transcription, embeddings, decisions, Deep Research and the Antigravity managed agent.
 
